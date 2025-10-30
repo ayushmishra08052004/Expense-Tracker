@@ -1,4 +1,3 @@
-import { h1, li } from "framer-motion/client"
 import { useStore } from "../store"
 import { useState } from "react"
 
